@@ -1,0 +1,21 @@
+<Solution>
+  <Folder Name="/1.presentation/">
+    <Project Path="NorthwindsAdmin/NorthwindsAdmin.csproj" />
+  </Folder>
+  <Folder Name="/2.Domain/">
+    <Project Path="Domain/Domain.csproj" />
+  </Folder>
+  <Folder Name="/2.Domain/models/" />
+  <Folder Name="/2.Domain/models/dto/">
+    <File Path="CustomerDto.cs" />
+  </Folder>
+  <Folder Name="/2.Domain/models/interface/">
+    <File Path="ICostumers.cs" />
+  </Folder>
+  <Folder Name="/2.Domain/services/">
+    <File Path="customerServices.cs" />
+  </Folder>
+  <Folder Name="/3.DataAccess/">
+    <Project Path="DataAccess/DataAccess.csproj" />
+  </Folder>
+</Solution>
